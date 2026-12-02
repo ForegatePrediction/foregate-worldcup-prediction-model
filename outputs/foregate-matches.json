@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T21:54:43.889Z",
+  "generatedAt": "2026-12-02T06:29:04.998Z",
   "dataIsSynthetic": false,
   "matches": [
     {
@@ -955,17 +955,17 @@
       "group": "I",
       "home": "france",
       "away": "iraq",
-      "pHome": 0.8861,
-      "pDraw": 0.0968,
+      "pHome": 0.8864,
+      "pDraw": 0.0966,
       "pAway": 0.017,
-      "expGoalsHome": 2.86,
+      "expGoalsHome": 2.87,
       "expGoalsAway": 0.3,
-      "over25": 0.6115,
+      "over25": 0.6121,
       "btts": 0.2491,
       "topScore": "2-0",
-      "topScoreP": 0.1738,
+      "topScoreP": 0.1736,
       "drivers": [
-        "France is 530 Elo points stronger — the model's lean",
+        "France is 531 Elo points stronger — the model's lean",
         "Expected score 2.9-0.3, over-2.5 goals 61%"
       ]
     },
@@ -993,17 +993,17 @@
       "group": "I",
       "home": "senegal",
       "away": "iraq",
-      "pHome": 0.7261,
-      "pDraw": 0.1985,
-      "pAway": 0.0755,
+      "pHome": 0.7273,
+      "pDraw": 0.1979,
+      "pAway": 0.0748,
       "expGoalsHome": 2.13,
       "expGoalsAway": 0.57,
       "over25": 0.5062,
-      "btts": 0.3934,
+      "btts": 0.3921,
       "topScore": "2-0",
-      "topScoreP": 0.1525,
+      "topScoreP": 0.1529,
       "drivers": [
-        "Senegal is 273 Elo points stronger — the model's lean",
+        "Senegal is 274 Elo points stronger — the model's lean",
         "Expected score 2.1-0.6, over-2.5 goals 51%"
       ]
     },
@@ -1031,17 +1031,17 @@
       "group": "I",
       "home": "iraq",
       "away": "norway",
-      "pHome": 0.0244,
-      "pDraw": 0.1295,
-      "pAway": 0.8461,
+      "pHome": 0.0243,
+      "pDraw": 0.1292,
+      "pAway": 0.8465,
       "expGoalsHome": 0.3,
       "expGoalsAway": 2.48,
-      "over25": 0.5256,
+      "over25": 0.5263,
       "btts": 0.2435,
       "topScore": "0-2",
-      "topScoreP": 0.1909,
+      "topScoreP": 0.1908,
       "drivers": [
-        "Norway is 396 Elo points stronger — the model's lean",
+        "Norway is 397 Elo points stronger — the model's lean",
         "Expected score 0.3-2.5, over-2.5 goals 53%"
       ]
     },
