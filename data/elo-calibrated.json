@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T10:56:22.409Z",
+  "generatedAt": "2026-12-04T17:40:29.825Z",
   "source": "World Football Elo — https://www.eloratings.net",
-  "snapshotDate": "2026-12-03",
+  "snapshotDate": "2026-12-04",
   "dataIsSynthetic": false,
   "method": "Real World Football Elo snapshot used directly (already calibrated on all real internationals).",
   "ratings": {
     "mexico": 1841,
-    "south-africa": 1593,
+    "south-africa": 1592,
     "south-korea": 1723,
     "czech-republic": 1647,
     "canada": 1762,

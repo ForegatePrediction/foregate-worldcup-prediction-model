@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T10:56:23.186Z",
+  "generatedAt": "2026-12-04T17:40:30.802Z",
   "dataIsSynthetic": false,
   "matches": [
     {
@@ -7,17 +7,17 @@
       "group": "A",
       "home": "mexico",
       "away": "south-africa",
-      "pHome": 0.7599,
-      "pDraw": 0.1784,
-      "pAway": 0.0618,
-      "expGoalsHome": 2.27,
+      "pHome": 0.761,
+      "pDraw": 0.1778,
+      "pAway": 0.0612,
+      "expGoalsHome": 2.28,
       "expGoalsAway": 0.53,
       "over25": 0.532,
-      "btts": 0.3808,
+      "btts": 0.3794,
       "topScore": "2-0",
-      "topScoreP": 0.156,
+      "topScoreP": 0.1564,
       "drivers": [
-        "Mexico is 323 Elo points stronger — the model's lean",
+        "Mexico is 324 Elo points stronger — the model's lean",
         "Mexico gets the host-nation venue bonus (+75 Elo)",
         "Expected score 2.3-0.5, over-2.5 goals 53%"
       ]
@@ -67,17 +67,17 @@
       "group": "A",
       "home": "south-africa",
       "away": "south-korea",
-      "pHome": 0.199,
-      "pDraw": 0.2675,
-      "pAway": 0.5335,
+      "pHome": 0.1979,
+      "pDraw": 0.2671,
+      "pAway": 0.5349,
       "expGoalsHome": 0.98,
       "expGoalsAway": 1.72,
       "over25": 0.5063,
-      "btts": 0.5273,
+      "btts": 0.5267,
       "topScore": "1-1",
-      "topScoreP": 0.1279,
+      "topScoreP": 0.1278,
       "drivers": [
-        "South Korea is 130 Elo points stronger — the model's lean",
+        "South Korea is 131 Elo points stronger — the model's lean",
         "Expected score 1.0-1.7, over-2.5 goals 51%"
       ]
     },
@@ -86,17 +86,17 @@
       "group": "A",
       "home": "south-africa",
       "away": "czech-republic",
-      "pHome": 0.2862,
-      "pDraw": 0.2861,
-      "pAway": 0.4278,
-      "expGoalsHome": 1.2,
-      "expGoalsAway": 1.5,
+      "pHome": 0.2849,
+      "pDraw": 0.2859,
+      "pAway": 0.4292,
+      "expGoalsHome": 1.19,
+      "expGoalsAway": 1.51,
       "over25": 0.5064,
-      "btts": 0.5583,
+      "btts": 0.558,
       "topScore": "1-1",
-      "topScoreP": 0.1366,
+      "topScoreP": 0.1365,
       "drivers": [
-        "Both sides rated within 54 Elo — close to a coin-flip",
+        "Both sides rated within 55 Elo — close to a coin-flip",
         "Tight rating + low-scoring tendency -> elevated draw chance (29%)",
         "Expected score 1.2-1.5, over-2.5 goals 51%"
       ]
