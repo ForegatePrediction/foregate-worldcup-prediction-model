@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T21:06:07.508Z",
+  "generatedAt": "2026-12-09T23:51:30.508Z",
   "sims": 10000,
   "seed": 2026,
   "dataIsSynthetic": false,
@@ -9,110 +9,91 @@
       "team": "spain",
       "group": "H",
       "elo": 2258,
-      "advance": 0.9994,
-      "r16": 0.9633,
-      "qf": 0.8731,
-      "sf": 0.7424,
-      "final": 0.5954,
-      "champion": 0.4438,
+      "advance": 0.9991,
+      "r16": 0.9671,
+      "qf": 0.8813,
+      "sf": 0.7437,
+      "final": 0.5983,
+      "champion": 0.4451,
       "championCI": [
-        0.4341,
-        0.4535
+        0.4354,
+        0.4548
       ],
       "drivers": [
         "Calibrated Elo 2258, Group H; advance probability 100%",
-        "Title favourite (44.4%)"
+        "Title favourite (44.5%)"
       ]
     },
     {
       "team": "england",
       "group": "L",
       "elo": 2182,
-      "advance": 0.9983,
-      "r16": 0.9342,
-      "qf": 0.7894,
-      "sf": 0.5903,
-      "final": 0.3925,
-      "champion": 0.2196,
+      "advance": 0.9981,
+      "r16": 0.9393,
+      "qf": 0.7947,
+      "sf": 0.6051,
+      "final": 0.4053,
+      "champion": 0.2242,
       "championCI": [
-        0.2115,
-        0.2277
+        0.216,
+        0.2324
       ],
       "drivers": [
         "Calibrated Elo 2182, Group L; advance probability 100%",
-        "Title favourite (22.0%)"
+        "Title favourite (22.4%)"
       ]
     },
     {
       "team": "argentina",
       "group": "J",
       "elo": 2158,
-      "advance": 0.9977,
-      "r16": 0.9296,
-      "qf": 0.7677,
-      "sf": 0.5546,
-      "final": 0.3487,
-      "champion": 0.1786,
+      "advance": 0.9979,
+      "r16": 0.9284,
+      "qf": 0.7586,
+      "sf": 0.546,
+      "final": 0.339,
+      "champion": 0.1686,
       "championCI": [
-        0.1711,
-        0.1861
+        0.1613,
+        0.1759
       ],
       "drivers": [
         "Calibrated Elo 2158, Group J; advance probability 100%",
-        "Title favourite (17.9%)"
+        "Title favourite (16.9%)"
       ]
     },
     {
       "team": "france",
       "group": "I",
       "elo": 2069,
-      "advance": 0.9858,
-      "r16": 0.8294,
-      "qf": 0.5701,
-      "sf": 0.3195,
-      "final": 0.1544,
-      "champion": 0.0536,
+      "advance": 0.987,
+      "r16": 0.8264,
+      "qf": 0.5639,
+      "sf": 0.3263,
+      "final": 0.1565,
+      "champion": 0.0578,
       "championCI": [
-        0.0492,
-        0.058
+        0.0532,
+        0.0624
       ],
       "drivers": [
         "Calibrated Elo 2069, Group I; advance probability 99%",
-        "Live title contender (5.4%)"
-      ]
-    },
-    {
-      "team": "belgium",
-      "group": "G",
-      "elo": 1994,
-      "advance": 0.9911,
-      "r16": 0.7855,
-      "qf": 0.4684,
-      "sf": 0.2132,
-      "final": 0.0739,
-      "champion": 0.019,
-      "championCI": [
-        0.0163,
-        0.0217
-      ],
-      "drivers": [
-        "Calibrated Elo 1994, Group G; advance probability 99%",
-        "Solid qualifier, capable of a deep knockout run"
+        "Live title contender (5.8%)"
       ]
     },
     {
       "team": "portugal",
       "group": "K",
       "elo": 2005,
-      "advance": 0.9811,
-      "r16": 0.7478,
-      "qf": 0.4174,
-      "sf": 0.1925,
-      "final": 0.0749,
-      "champion": 0.0175,
+      "advance": 0.9828,
+      "r16": 0.7435,
+      "qf": 0.42,
+      "sf": 0.1964,
+      "final": 0.0696,
+      "champion": 0.0176,
       "championCI": [
-        0.0149,
-        0.0201
+        0.015,
+        0.0202
       ],
       "drivers": [
         "Calibrated Elo 2005, Group K; advance probability 98%",
@@ -120,21 +101,21 @@
       ]
     },
     {
-      "team": "brazil",
-      "group": "C",
-      "elo": 1983,
-      "advance": 0.9825,
-      "r16": 0.7247,
-      "qf": 0.4001,
-      "sf": 0.1766,
-      "final": 0.0576,
-      "champion": 0.0138,
+      "team": "belgium",
+      "group": "G",
+      "elo": 1994,
+      "advance": 0.9926,
+      "r16": 0.7921,
+      "qf": 0.4606,
+      "sf": 0.204,
+      "final": 0.069,
+      "champion": 0.0165,
       "championCI": [
-        0.0115,
-        0.0161
+        0.014,
+        0.019
       ],
       "drivers": [
-        "Calibrated Elo 1983, Group C; advance probability 98%",
+        "Calibrated Elo 1994, Group G; advance probability 99%",
         "Solid qualifier, capable of a deep knockout run"
       ]
     },
@@ -142,15 +123,15 @@
       "team": "colombia",
       "group": "K",
       "elo": 1987,
-      "advance": 0.9755,
-      "r16": 0.7054,
-      "qf": 0.3761,
-      "sf": 0.1706,
-      "final": 0.0568,
-      "champion": 0.0132,
+      "advance": 0.9756,
+      "r16": 0.7018,
+      "qf": 0.3696,
+      "sf": 0.1616,
+      "final": 0.0547,
+      "champion": 0.0138,
       "championCI": [
-        0.011,
-        0.0154
+        0.0115,
+        0.0161
       ],
       "drivers": [
         "Calibrated Elo 1987, Group K; advance probability 98%",
@@ -161,15 +142,15 @@
       "team": "switzerland",
       "group": "B",
       "elo": 1976,
-      "advance": 0.9927,
-      "r16": 0.744,
-      "qf": 0.41,
-      "sf": 0.1749,
-      "final": 0.0531,
-      "champion": 0.0119,
+      "advance": 0.993,
+      "r16": 0.7415,
+      "qf": 0.4181,
+      "sf": 0.1784,
+      "final": 0.0547,
+      "champion": 0.0132,
       "championCI": [
-        0.0098,
-        0.014
+        0.011,
+        0.0154
       ],
       "drivers": [
         "Calibrated Elo 1976, Group B; advance probability 99%",
@@ -177,18 +158,37 @@
       ]
     },
     {
+      "team": "brazil",
+      "group": "C",
+      "elo": 1983,
+      "advance": 0.9844,
+      "r16": 0.7213,
+      "qf": 0.3981,
+      "sf": 0.1786,
+      "final": 0.0574,
+      "champion": 0.0131,
+      "championCI": [
+        0.0109,
+        0.0153
+      ],
+      "drivers": [
+        "Calibrated Elo 1983, Group C; advance probability 98%",
+        "Solid qualifier, capable of a deep knockout run"
+      ]
+    },
+    {
       "team": "germany",
       "group": "E",
       "elo": 1953,
-      "advance": 0.9803,
-      "r16": 0.6788,
-      "qf": 0.3417,
-      "sf": 0.1314,
-      "final": 0.038,
-      "champion": 0.0075,
+      "advance": 0.982,
+      "r16": 0.6858,
+      "qf": 0.3487,
+      "sf": 0.141,
+      "final": 0.0413,
+      "champion": 0.007,
       "championCI": [
-        0.0058,
-        0.0092
+        0.0054,
+        0.0086
       ],
       "drivers": [
         "Calibrated Elo 1953, Group E; advance probability 98%",
@@ -199,15 +199,15 @@
       "team": "netherlands",
       "group": "F",
       "elo": 1953,
-      "advance": 0.9703,
-      "r16": 0.6522,
-      "qf": 0.3199,
-      "sf": 0.1233,
-      "final": 0.0365,
-      "champion": 0.0062,
+      "advance": 0.9711,
+      "r16": 0.6514,
+      "qf": 0.3222,
+      "sf": 0.1219,
+      "final": 0.0339,
+      "champion": 0.0057,
       "championCI": [
-        0.0047,
-        0.0077
+        0.0042,
+        0.0072
       ],
       "drivers": [
         "Calibrated Elo 1953, Group F; advance probability 97%",
@@ -218,15 +218,15 @@
       "team": "norway",
       "group": "I",
       "elo": 1935,
-      "advance": 0.9358,
-      "r16": 0.5496,
-      "qf": 0.2374,
-      "sf": 0.0851,
-      "final": 0.0232,
-      "champion": 0.0037,
+      "advance": 0.935,
+      "r16": 0.551,
+      "qf": 0.2441,
+      "sf": 0.0885,
+      "final": 0.0242,
+      "champion": 0.0052,
       "championCI": [
-        0.0025,
-        0.0049
+        0.0038,
+        0.0066
       ],
       "drivers": [
         "Calibrated Elo 1935, Group I; advance probability 94%",
@@ -237,15 +237,15 @@
       "team": "mexico",
       "group": "A",
       "elo": 1841,
-      "advance": 0.9703,
-      "r16": 0.6241,
-      "qf": 0.2671,
-      "sf": 0.0808,
-      "final": 0.0168,
-      "champion": 0.0033,
+      "advance": 0.9719,
+      "r16": 0.6269,
+      "qf": 0.2722,
+      "sf": 0.0898,
+      "final": 0.0192,
+      "champion": 0.0026,
       "championCI": [
-        0.0022,
-        0.0044
+        0.0016,
+        0.0036
       ],
       "drivers": [
         "Calibrated Elo 1841, Group A; advance probability 97%",
@@ -256,37 +256,18 @@
       "team": "morocco",
       "group": "C",
       "elo": 1899,
-      "advance": 0.9477,
-      "r16": 0.5334,
-      "qf": 0.2133,
-      "sf": 0.066,
-      "final": 0.0151,
-      "champion": 0.0018,
+      "advance": 0.9466,
+      "r16": 0.5353,
+      "qf": 0.2069,
+      "sf": 0.0637,
+      "final": 0.014,
+      "champion": 0.0016,
       "championCI": [
-        0.001,
-        0.0026
+        0.0008,
+        0.0024
       ],
       "drivers": [
         "Calibrated Elo 1899, Group C; advance probability 95%",
-        "Solid qualifier, capable of a deep knockout run"
-      ]
-    },
-    {
-      "team": "japan",
-      "group": "F",
-      "elo": 1898,
-      "advance": 0.9479,
-      "r16": 0.5366,
-      "qf": 0.2176,
-      "sf": 0.07,
-      "final": 0.0151,
-      "champion": 0.0014,
-      "championCI": [
-        0.0007,
-        0.0021
-      ],
-      "drivers": [
-        "Calibrated Elo 1898, Group F; advance probability 95%",
         "Solid qualifier, capable of a deep knockout run"
       ]
     },
@@ -295,14 +276,14 @@
       "group": "H",
       "elo": 1870,
       "advance": 0.9278,
-      "r16": 0.4456,
-      "qf": 0.1352,
-      "sf": 0.0389,
-      "final": 0.0063,
-      "champion": 0.0012,
+      "r16": 0.4495,
+      "qf": 0.1383,
+      "sf": 0.0405,
+      "final": 0.0072,
+      "champion": 0.0014,
       "championCI": [
-        0.0005,
-        0.0019
+        0.0007,
+        0.0021
       ],
       "drivers": [
         "Calibrated Elo 1870, Group H; advance probability 93%",
@@ -313,15 +294,15 @@
       "team": "usa",
       "group": "D",
       "elo": 1810,
-      "advance": 0.8313,
-      "r16": 0.4226,
-      "qf": 0.1518,
-      "sf": 0.042,
-      "final": 0.0081,
-      "champion": 0.0008,
+      "advance": 0.8318,
+      "r16": 0.4227,
+      "qf": 0.1532,
+      "sf": 0.0435,
+      "final": 0.0087,
+      "champion": 0.0011,
       "championCI": [
-        0.0002,
-        0.0014
+        0.0005,
+        0.0017
       ],
       "drivers": [
         "Calibrated Elo 1810, Group D; advance probability 83%",
@@ -329,56 +310,18 @@
       ]
     },
     {
-      "team": "ecuador",
-      "group": "E",
-      "elo": 1856,
-      "advance": 0.9424,
-      "r16": 0.4652,
-      "qf": 0.152,
-      "sf": 0.0412,
-      "final": 0.0074,
-      "champion": 0.0006,
-      "championCI": [
-        0.0001,
-        0.0011
-      ],
-      "drivers": [
-        "Calibrated Elo 1856, Group E; advance probability 94%",
-        "Solid qualifier, capable of a deep knockout run"
-      ]
-    },
-    {
-      "team": "austria",
-      "group": "J",
-      "elo": 1838,
-      "advance": 0.8217,
-      "r16": 0.333,
-      "qf": 0.0954,
-      "sf": 0.0239,
-      "final": 0.0035,
-      "champion": 0.0006,
-      "championCI": [
-        0.0001,
-        0.0011
-      ],
-      "drivers": [
-        "Calibrated Elo 1838, Group J; advance probability 82%",
-        "Solid qualifier, capable of a deep knockout run"
-      ]
-    },
-    {
       "team": "croatia",
       "group": "L",
       "elo": 1858,
-      "advance": 0.9192,
-      "r16": 0.4171,
-      "qf": 0.1267,
-      "sf": 0.0333,
-      "final": 0.0057,
-      "champion": 0.0006,
+      "advance": 0.9165,
+      "r16": 0.4203,
+      "qf": 0.1245,
+      "sf": 0.0318,
+      "final": 0.0053,
+      "champion": 0.0011,
       "championCI": [
-        0.0001,
-        0.0011
+        0.0005,
+        0.0017
       ],
       "drivers": [
         "Calibrated Elo 1858, Group L; advance probability 92%",
@@ -386,21 +329,40 @@
       ]
     },
     {
-      "team": "canada",
-      "group": "B",
-      "elo": 1762,
-      "advance": 0.9379,
-      "r16": 0.4044,
-      "qf": 0.1139,
-      "sf": 0.0273,
-      "final": 0.0032,
-      "champion": 0.0004,
+      "team": "ecuador",
+      "group": "E",
+      "elo": 1856,
+      "advance": 0.9461,
+      "r16": 0.4641,
+      "qf": 0.1581,
+      "sf": 0.0418,
+      "final": 0.0071,
+      "champion": 0.001,
       "championCI": [
-        0,
-        0.0008
+        0.0004,
+        0.0016
       ],
       "drivers": [
-        "Calibrated Elo 1762, Group B; advance probability 94%",
+        "Calibrated Elo 1856, Group E; advance probability 95%",
+        "Solid qualifier, capable of a deep knockout run"
+      ]
+    },
+    {
+      "team": "japan",
+      "group": "F",
+      "elo": 1898,
+      "advance": 0.9481,
+      "r16": 0.5341,
+      "qf": 0.2089,
+      "sf": 0.0621,
+      "final": 0.014,
+      "champion": 0.001,
+      "championCI": [
+        0.0004,
+        0.0016
+      ],
+      "drivers": [
+        "Calibrated Elo 1898, Group F; advance probability 95%",
         "Solid qualifier, capable of a deep knockout run"
       ]
     },
@@ -408,15 +370,15 @@
       "team": "paraguay",
       "group": "D",
       "elo": 1856,
-      "advance": 0.8074,
-      "r16": 0.3943,
-      "qf": 0.1352,
-      "sf": 0.0367,
-      "final": 0.0068,
-      "champion": 0.0003,
+      "advance": 0.8135,
+      "r16": 0.3961,
+      "qf": 0.1296,
+      "sf": 0.0325,
+      "final": 0.0064,
+      "champion": 0.0008,
       "championCI": [
-        0,
-        0.0006
+        0.0002,
+        0.0014
       ],
       "drivers": [
         "Calibrated Elo 1856, Group D; advance probability 81%",
@@ -424,21 +386,21 @@
       ]
     },
     {
-      "team": "ivory-coast",
-      "group": "E",
-      "elo": 1719,
-      "advance": 0.7143,
-      "r16": 0.1487,
-      "qf": 0.0281,
-      "sf": 0.0035,
-      "final": 0.0005,
-      "champion": 0.0002,
+      "team": "canada",
+      "group": "B",
+      "elo": 1762,
+      "advance": 0.933,
+      "r16": 0.3931,
+      "qf": 0.1097,
+      "sf": 0.0211,
+      "final": 0.0038,
+      "champion": 0.0006,
       "championCI": [
-        0,
-        0.0005
+        0.0001,
+        0.0011
       ],
       "drivers": [
-        "Calibrated Elo 1719, Group E; advance probability 71%",
+        "Calibrated Elo 1762, Group B; advance probability 93%",
         "Solid qualifier, capable of a deep knockout run"
       ]
     },
@@ -446,15 +408,15 @@
       "team": "senegal",
       "group": "I",
       "elo": 1812,
-      "advance": 0.7507,
-      "r16": 0.2365,
-      "qf": 0.0684,
-      "sf": 0.0145,
-      "final": 0.0022,
-      "champion": 0.0002,
+      "advance": 0.7458,
+      "r16": 0.238,
+      "qf": 0.0689,
+      "sf": 0.0134,
+      "final": 0.0024,
+      "champion": 0.0004,
       "championCI": [
         0,
-        0.0005
+        0.0008
       ],
       "drivers": [
         "Calibrated Elo 1812, Group I; advance probability 75%",
@@ -462,78 +424,40 @@
       ]
     },
     {
-      "team": "australia",
-      "group": "D",
-      "elo": 1773,
-      "advance": 0.6085,
-      "r16": 0.1904,
-      "qf": 0.0457,
-      "sf": 0.0083,
-      "final": 0.0007,
-      "champion": 0.0001,
-      "championCI": [
-        0,
-        0.0003
-      ],
-      "drivers": [
-        "Calibrated Elo 1773, Group D; advance probability 61%",
-        "Solid qualifier, capable of a deep knockout run"
-      ]
-    },
-    {
       "team": "sweden",
       "group": "F",
       "elo": 1783,
-      "advance": 0.8127,
-      "r16": 0.2419,
-      "qf": 0.0584,
-      "sf": 0.0115,
-      "final": 0.0014,
-      "champion": 0.0001,
+      "advance": 0.8045,
+      "r16": 0.2478,
+      "qf": 0.0579,
+      "sf": 0.0107,
+      "final": 0.0017,
+      "champion": 0.0003,
       "championCI": [
         0,
-        0.0003
+        0.0006
       ],
       "drivers": [
-        "Calibrated Elo 1783, Group F; advance probability 81%",
+        "Calibrated Elo 1783, Group F; advance probability 80%",
         "Solid qualifier, capable of a deep knockout run"
       ]
     },
     {
-      "team": "south-africa",
-      "group": "A",
-      "elo": 1592,
-      "advance": 0.397,
-      "r16": 0.039,
-      "qf": 0.0038,
-      "sf": 0.0001,
-      "final": 0,
-      "champion": 0,
+      "team": "austria",
+      "group": "J",
+      "elo": 1838,
+      "advance": 0.8226,
+      "r16": 0.332,
+      "qf": 0.0987,
+      "sf": 0.0214,
+      "final": 0.0038,
+      "champion": 0.0002,
       "championCI": [
         0,
-        0
+        0.0005
       ],
       "drivers": [
-        "Calibrated Elo 1592, Group A; advance probability 40%",
-        "Advancing from the group is already a challenge"
-      ]
-    },
-    {
-      "team": "south-korea",
-      "group": "A",
-      "elo": 1723,
-      "advance": 0.7635,
-      "r16": 0.197,
-      "qf": 0.0334,
-      "sf": 0.0054,
-      "final": 0.0004,
-      "champion": 0,
-      "championCI": [
-        0,
-        0
-      ],
-      "drivers": [
-        "Calibrated Elo 1723, Group A; advance probability 76%",
+        "Calibrated Elo 1838, Group J; advance probability 82%",
         "Solid qualifier, capable of a deep knockout run"
       ]
     },
@@ -541,29 +465,29 @@
       "team": "czech-republic",
       "group": "A",
       "elo": 1647,
-      "advance": 0.5681,
-      "r16": 0.0864,
-      "qf": 0.0095,
-      "sf": 0.0009,
+      "advance": 0.5592,
+      "r16": 0.0806,
+      "qf": 0.01,
+      "sf": 0.0008,
       "final": 0.0002,
-      "champion": 0,
+      "champion": 0.0001,
       "championCI": [
         0,
-        0
+        0.0003
       ],
       "drivers": [
-        "Calibrated Elo 1647, Group A; advance probability 57%",
+        "Calibrated Elo 1647, Group A; advance probability 56%",
         "Solid qualifier, capable of a deep knockout run"
       ]
     },
     {
-      "team": "bosnia-and-herzegovina",
-      "group": "B",
-      "elo": 1672,
-      "advance": 0.6647,
-      "r16": 0.0974,
-      "qf": 0.0147,
-      "sf": 0.002,
+      "team": "south-africa",
+      "group": "A",
+      "elo": 1593,
+      "advance": 0.4026,
+      "r16": 0.0381,
+      "qf": 0.0035,
+      "sf": 0.0002,
       "final": 0,
       "champion": 0,
       "championCI": [
@@ -571,7 +495,45 @@
         0
       ],
       "drivers": [
-        "Calibrated Elo 1672, Group B; advance probability 66%",
+        "Calibrated Elo 1593, Group A; advance probability 40%",
+        "Advancing from the group is already a challenge"
+      ]
+    },
+    {
+      "team": "south-korea",
+      "group": "A",
+      "elo": 1723,
+      "advance": 0.766,
+      "r16": 0.1955,
+      "qf": 0.0353,
+      "sf": 0.005,
+      "final": 0.0004,
+      "champion": 0,
+      "championCI": [
+        0,
+        0
+      ],
+      "drivers": [
+        "Calibrated Elo 1723, Group A; advance probability 77%",
+        "Solid qualifier, capable of a deep knockout run"
+      ]
+    },
+    {
+      "team": "bosnia-and-herzegovina",
+      "group": "B",
+      "elo": 1672,
+      "advance": 0.6667,
+      "r16": 0.1027,
+      "qf": 0.014,
+      "sf": 0.0013,
+      "final": 0,
+      "champion": 0,
+      "championCI": [
+        0,
+        0
+      ],
+      "drivers": [
+        "Calibrated Elo 1672, Group B; advance probability 67%",
         "Solid qualifier, capable of a deep knockout run"
       ]
     },
@@ -579,9 +541,9 @@
       "team": "qatar",
       "group": "B",
       "elo": 1455,
-      "advance": 0.0978,
-      "r16": 0.0038,
-      "qf": 0.0001,
+      "advance": 0.1033,
+      "r16": 0.0029,
+      "qf": 0,
       "sf": 0,
       "final": 0,
       "champion": 0,
@@ -598,9 +560,9 @@
       "team": "haiti",
       "group": "C",
       "elo": 1545,
-      "advance": 0.1356,
-      "r16": 0.0082,
-      "qf": 0.0004,
+      "advance": 0.1304,
+      "r16": 0.007,
+      "qf": 0.0005,
       "sf": 0,
       "final": 0,
       "champion": 0,
@@ -609,7 +571,7 @@
         0
       ],
       "drivers": [
-        "Calibrated Elo 1545, Group C; advance probability 14%",
+        "Calibrated Elo 1545, Group C; advance probability 13%",
         "Advancing from the group is already a challenge"
       ]
     },
@@ -617,11 +579,11 @@
       "team": "scotland",
       "group": "C",
       "elo": 1715,
-      "advance": 0.6116,
-      "r16": 0.1199,
-      "qf": 0.0233,
-      "sf": 0.0023,
-      "final": 0.0004,
+      "advance": 0.6121,
+      "r16": 0.1149,
+      "qf": 0.0227,
+      "sf": 0.0027,
+      "final": 0.0001,
       "champion": 0,
       "championCI": [
         0,
@@ -633,21 +595,40 @@
       ]
     },
     {
-      "team": "turkey",
+      "team": "australia",
       "group": "D",
-      "elo": 1750,
-      "advance": 0.5392,
-      "r16": 0.1423,
-      "qf": 0.0281,
-      "sf": 0.0042,
-      "final": 0.0003,
+      "elo": 1772,
+      "advance": 0.6051,
+      "r16": 0.189,
+      "qf": 0.045,
+      "sf": 0.0077,
+      "final": 0.0007,
       "champion": 0,
       "championCI": [
         0,
         0
       ],
       "drivers": [
-        "Calibrated Elo 1750, Group D; advance probability 54%",
+        "Calibrated Elo 1772, Group D; advance probability 61%",
+        "Solid qualifier, capable of a deep knockout run"
+      ]
+    },
+    {
+      "team": "turkey",
+      "group": "D",
+      "elo": 1750,
+      "advance": 0.5266,
+      "r16": 0.1418,
+      "qf": 0.0299,
+      "sf": 0.0052,
+      "final": 0.0005,
+      "champion": 0,
+      "championCI": [
+        0,
+        0
+      ],
+      "drivers": [
+        "Calibrated Elo 1750, Group D; advance probability 53%",
         "Solid qualifier, capable of a deep knockout run"
       ]
     },
@@ -655,9 +636,9 @@
       "team": "curacao",
       "group": "E",
       "elo": 1484,
-      "advance": 0.0913,
-      "r16": 0.0031,
-      "qf": 0.0004,
+      "advance": 0.0922,
+      "r16": 0.0033,
+      "qf": 0.0002,
       "sf": 0,
       "final": 0,
       "champion": 0,
@@ -671,12 +652,31 @@
       ]
     },
     {
+      "team": "ivory-coast",
+      "group": "E",
+      "elo": 1719,
+      "advance": 0.7193,
+      "r16": 0.1489,
+      "qf": 0.0281,
+      "sf": 0.0034,
+      "final": 0.0001,
+      "champion": 0,
+      "championCI": [
+        0,
+        0
+      ],
+      "drivers": [
+        "Calibrated Elo 1719, Group E; advance probability 72%",
+        "Solid qualifier, capable of a deep knockout run"
+      ]
+    },
+    {
       "team": "tunisia",
       "group": "F",
       "elo": 1488,
-      "advance": 0.0594,
-      "r16": 0.0024,
-      "qf": 0.0003,
+      "advance": 0.0616,
+      "r16": 0.0022,
+      "qf": 0.0004,
       "sf": 0,
       "final": 0,
       "champion": 0,
@@ -693,18 +693,18 @@
       "team": "egypt",
       "group": "G",
       "elo": 1703,
-      "advance": 0.6533,
-      "r16": 0.1307,
-      "qf": 0.0191,
-      "sf": 0.0019,
-      "final": 0.0001,
+      "advance": 0.6584,
+      "r16": 0.1306,
+      "qf": 0.0223,
+      "sf": 0.0021,
+      "final": 0,
       "champion": 0,
       "championCI": [
         0,
         0
       ],
       "drivers": [
-        "Calibrated Elo 1703, Group G; advance probability 65%",
+        "Calibrated Elo 1703, Group G; advance probability 66%",
         "Solid qualifier, capable of a deep knockout run"
       ]
     },
@@ -712,11 +712,11 @@
       "team": "iran",
       "group": "G",
       "elo": 1743,
-      "advance": 0.7596,
-      "r16": 0.2049,
-      "qf": 0.0426,
-      "sf": 0.0068,
-      "final": 0.0007,
+      "advance": 0.7573,
+      "r16": 0.2005,
+      "qf": 0.0366,
+      "sf": 0.0036,
+      "final": 0.0004,
       "champion": 0,
       "championCI": [
         0,
@@ -731,10 +731,10 @@
       "team": "new-zealand",
       "group": "G",
       "elo": 1563,
-      "advance": 0.2585,
-      "r16": 0.0166,
-      "qf": 0.0009,
-      "sf": 0,
+      "advance": 0.2536,
+      "r16": 0.0184,
+      "qf": 0.0025,
+      "sf": 0.0001,
       "final": 0,
       "champion": 0,
       "championCI": [
@@ -742,7 +742,7 @@
         0
       ],
       "drivers": [
-        "Calibrated Elo 1563, Group G; advance probability 26%",
+        "Calibrated Elo 1563, Group G; advance probability 25%",
         "Advancing from the group is already a challenge"
       ]
     },
@@ -750,9 +750,9 @@
       "team": "cape-verde",
       "group": "H",
       "elo": 1521,
-      "advance": 0.1431,
-      "r16": 0.0073,
-      "qf": 0.0006,
+      "advance": 0.1497,
+      "r16": 0.0066,
+      "qf": 0.0002,
       "sf": 0,
       "final": 0,
       "champion": 0,
@@ -761,7 +761,7 @@
         0
       ],
       "drivers": [
-        "Calibrated Elo 1521, Group H; advance probability 14%",
+        "Calibrated Elo 1521, Group H; advance probability 15%",
         "Advancing from the group is already a challenge"
       ]
     },
@@ -769,10 +769,10 @@
       "team": "saudi-arabia",
       "group": "H",
       "elo": 1642,
-      "advance": 0.4394,
-      "r16": 0.048,
-      "qf": 0.0062,
-      "sf": 0.0006,
+      "advance": 0.4348,
+      "r16": 0.0478,
+      "qf": 0.0066,
+      "sf": 0.0003,
       "final": 0,
       "champion": 0,
       "championCI": [
@@ -780,7 +780,7 @@
         0
       ],
       "drivers": [
-        "Calibrated Elo 1642, Group H; advance probability 44%",
+        "Calibrated Elo 1642, Group H; advance probability 43%",
         "Advancing from the group is already a challenge"
       ]
     },
@@ -788,9 +788,9 @@
       "team": "iraq",
       "group": "I",
       "elo": 1539,
-      "advance": 0.0685,
-      "r16": 0.0035,
-      "qf": 0.0004,
+      "advance": 0.0736,
+      "r16": 0.0039,
+      "qf": 0.0003,
       "sf": 0.0001,
       "final": 0,
       "champion": 0,
@@ -807,10 +807,10 @@
       "team": "algeria",
       "group": "J",
       "elo": 1688,
-      "advance": 0.4381,
-      "r16": 0.0678,
-      "qf": 0.0095,
-      "sf": 0.0012,
+      "advance": 0.4474,
+      "r16": 0.0697,
+      "qf": 0.0105,
+      "sf": 0.0011,
       "final": 0,
       "champion": 0,
       "championCI": [
@@ -818,7 +818,7 @@
         0
       ],
       "drivers": [
-        "Calibrated Elo 1688, Group J; advance probability 44%",
+        "Calibrated Elo 1688, Group J; advance probability 45%",
         "Advancing from the group is already a challenge"
       ]
     },
@@ -826,10 +826,10 @@
       "team": "jordan",
       "group": "J",
       "elo": 1644,
-      "advance": 0.3215,
-      "r16": 0.0384,
-      "qf": 0.0055,
-      "sf": 0.0001,
+      "advance": 0.3138,
+      "r16": 0.0361,
+      "qf": 0.0034,
+      "sf": 0.0002,
       "final": 0,
       "champion": 0,
       "championCI": [
@@ -837,7 +837,7 @@
         0
       ],
       "drivers": [
-        "Calibrated Elo 1644, Group J; advance probability 32%",
+        "Calibrated Elo 1644, Group J; advance probability 31%",
         "Advancing from the group is already a challenge"
       ]
     },
@@ -845,11 +845,11 @@
       "team": "dr-congo",
       "group": "K",
       "elo": 1675,
-      "advance": 0.3543,
-      "r16": 0.0465,
-      "qf": 0.0073,
+      "advance": 0.353,
+      "r16": 0.046,
+      "qf": 0.0075,
       "sf": 0.0006,
-      "final": 0,
+      "final": 0.0001,
       "champion": 0,
       "championCI": [
         0,
@@ -863,11 +863,11 @@
     {
       "team": "uzbekistan",
       "group": "K",
-      "elo": 1646,
-      "advance": 0.2654,
-      "r16": 0.0277,
-      "qf": 0.0044,
-      "sf": 0.0007,
+      "elo": 1645,
+      "advance": 0.2653,
+      "r16": 0.0286,
+      "qf": 0.0038,
+      "sf": 0.0005,
       "final": 0,
       "champion": 0,
       "championCI": [
@@ -875,7 +875,7 @@
         0
       ],
       "drivers": [
-        "Calibrated Elo 1646, Group K; advance probability 27%",
+        "Calibrated Elo 1645, Group K; advance probability 27%",
         "Advancing from the group is already a challenge"
       ]
     },
@@ -883,9 +883,9 @@
       "team": "ghana",
       "group": "L",
       "elo": 1515,
-      "advance": 0.1441,
-      "r16": 0.0062,
-      "qf": 0.0002,
+      "advance": 0.1394,
+      "r16": 0.0074,
+      "qf": 0.0005,
       "sf": 0,
       "final": 0,
       "champion": 0,
@@ -902,11 +902,11 @@
       "team": "panama",
       "group": "L",
       "elo": 1661,
-      "advance": 0.4957,
-      "r16": 0.0646,
-      "qf": 0.0092,
-      "sf": 0.0008,
-      "final": 0.0001,
+      "advance": 0.5018,
+      "r16": 0.068,
+      "qf": 0.0094,
+      "sf": 0.0013,
+      "final": 0,
       "champion": 0,
       "championCI": [
         0,
@@ -914,7 +914,7 @@
       ],
       "drivers": [
         "Calibrated Elo 1661, Group L; advance probability 50%",
-        "Advancing from the group is already a challenge"
+        "Solid qualifier, capable of a deep knockout run"
       ]
     }
   ]
