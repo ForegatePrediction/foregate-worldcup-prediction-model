@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T23:51:30.514Z",
+  "generatedAt": "2026-12-11T02:16:10.394Z",
   "dataIsSynthetic": false,
   "matches": [
     {
@@ -1319,18 +1319,18 @@
       "group": "L",
       "home": "england",
       "away": "panama",
-      "pHome": 0.8838,
-      "pDraw": 0.0988,
-      "pAway": 0.0175,
-      "expGoalsHome": 2.84,
+      "pHome": 0.8869,
+      "pDraw": 0.0962,
+      "pAway": 0.0169,
+      "expGoalsHome": 2.87,
       "expGoalsAway": 0.3,
-      "over25": 0.6061,
-      "btts": 0.2488,
+      "over25": 0.6133,
+      "btts": 0.2492,
       "topScore": "2-0",
-      "topScoreP": 0.1751,
+      "topScoreP": 0.1733,
       "drivers": [
-        "England is 521 Elo points stronger — the model's lean",
-        "Expected score 2.8-0.3, over-2.5 goals 61%"
+        "England is 533 Elo points stronger — the model's lean",
+        "Expected score 2.9-0.3, over-2.5 goals 61%"
       ]
     },
     {
@@ -1357,17 +1357,17 @@
       "group": "L",
       "home": "croatia",
       "away": "panama",
-      "pHome": 0.6262,
-      "pDraw": 0.2398,
-      "pAway": 0.1339,
-      "expGoalsHome": 1.91,
-      "expGoalsAway": 0.79,
+      "pHome": 0.6425,
+      "pDraw": 0.2339,
+      "pAway": 0.1236,
+      "expGoalsHome": 1.95,
+      "expGoalsAway": 0.75,
       "over25": 0.5063,
-      "btts": 0.4775,
+      "btts": 0.4663,
       "topScore": "2-0",
-      "topScoreP": 0.123,
+      "topScoreP": 0.1274,
       "drivers": [
-        "Croatia is 197 Elo points stronger — the model's lean",
+        "Croatia is 209 Elo points stronger — the model's lean",
         "Expected score 1.9-0.8, over-2.5 goals 51%"
       ]
     },
@@ -1376,18 +1376,18 @@
       "group": "L",
       "home": "ghana",
       "away": "panama",
-      "pHome": 0.1824,
-      "pDraw": 0.2618,
-      "pAway": 0.5559,
-      "expGoalsHome": 0.93,
-      "expGoalsAway": 1.77,
+      "pHome": 0.1948,
+      "pDraw": 0.2661,
+      "pAway": 0.5391,
+      "expGoalsHome": 0.97,
+      "expGoalsAway": 1.73,
       "over25": 0.5063,
-      "btts": 0.5174,
+      "btts": 0.5249,
       "topScore": "1-1",
-      "topScoreP": 0.1252,
+      "topScoreP": 0.1273,
       "drivers": [
-        "Panama is 146 Elo points stronger — the model's lean",
-        "Expected score 0.9-1.8, over-2.5 goals 51%"
+        "Panama is 134 Elo points stronger — the model's lean",
+        "Expected score 1.0-1.7, over-2.5 goals 51%"
       ]
     }
   ]
