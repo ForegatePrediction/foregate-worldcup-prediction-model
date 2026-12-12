@@ -1,14 +1,14 @@
 {
   "_note": "REAL national-team Elo for the 48 qualified teams, from World Football Elo (eloratings.net), snapshot 2026-06-21. Hosts get a venue bonus only when playing at home (USA/MEX/CAN 2026).",
   "source": "https://www.eloratings.net/World.tsv",
-  "snapshotDate": "2026-12-11",
+  "snapshotDate": "2026-12-12",
   "homeNations": [
     "usa",
     "mexico",
     "canada"
   ],
   "ratings": {
-    "mexico": 1841,
+    "mexico": 1842,
     "south-africa": 1593,
     "south-korea": 1723,
     "czech-republic": 1647,
@@ -20,9 +20,9 @@
     "morocco": 1899,
     "haiti": 1545,
     "scotland": 1715,
-    "usa": 1810,
+    "usa": 1811,
     "paraguay": 1856,
-    "australia": 1772,
+    "australia": 1773,
     "turkey": 1750,
     "germany": 1953,
     "curacao": 1484,
@@ -43,7 +43,7 @@
     "france": 2069,
     "senegal": 1812,
     "iraq": 1539,
-    "norway": 1935,
+    "norway": 1934,
     "argentina": 2158,
     "algeria": 1688,
     "austria": 1838,
