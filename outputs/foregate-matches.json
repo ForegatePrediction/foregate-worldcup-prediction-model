@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T00:49:23.727Z",
+  "generatedAt": "2026-12-14T00:27:05.492Z",
   "dataIsSynthetic": false,
   "matches": [
     {
@@ -358,20 +358,20 @@
       "group": "D",
       "home": "usa",
       "away": "paraguay",
-      "pHome": 0.373,
-      "pDraw": 0.2832,
-      "pAway": 0.3438,
-      "expGoalsHome": 1.44,
-      "expGoalsAway": 1.37,
+      "pHome": 0.3795,
+      "pDraw": 0.283,
+      "pAway": 0.3375,
+      "expGoalsHome": 1.45,
+      "expGoalsAway": 1.36,
       "over25": 0.5322,
-      "btts": 0.5841,
+      "btts": 0.5839,
       "topScore": "1-1",
       "topScoreP": 0.1343,
       "drivers": [
-        "Both sides rated within 30 Elo — close to a coin-flip",
+        "Both sides rated within 35 Elo — close to a coin-flip",
         "Usa gets the host-nation venue bonus (+75 Elo)",
         "Tight rating + low-scoring tendency -> elevated draw chance (28%)",
-        "Expected score 1.4-1.4, over-2.5 goals 53%"
+        "Expected score 1.5-1.4, over-2.5 goals 53%"
       ]
     },
     {
@@ -379,17 +379,17 @@
       "group": "D",
       "home": "usa",
       "away": "australia",
-      "pHome": 0.4845,
-      "pDraw": 0.272,
-      "pAway": 0.2434,
-      "expGoalsHome": 1.67,
-      "expGoalsAway": 1.13,
+      "pHome": 0.4914,
+      "pDraw": 0.2708,
+      "pAway": 0.2378,
+      "expGoalsHome": 1.69,
+      "expGoalsAway": 1.12,
       "over25": 0.5322,
-      "btts": 0.5659,
+      "btts": 0.5639,
       "topScore": "1-1",
-      "topScoreP": 0.1295,
+      "topScoreP": 0.1289,
       "drivers": [
-        "Usa is 113 Elo points stronger — the model's lean",
+        "Usa is 118 Elo points stronger — the model's lean",
         "Usa gets the host-nation venue bonus (+75 Elo)",
         "Expected score 1.7-1.1, over-2.5 goals 53%"
       ]
@@ -399,19 +399,19 @@
       "group": "D",
       "home": "usa",
       "away": "turkey",
-      "pHome": 0.516,
-      "pDraw": 0.2659,
-      "pAway": 0.218,
-      "expGoalsHome": 1.74,
-      "expGoalsAway": 1.07,
+      "pHome": 0.5229,
+      "pDraw": 0.2644,
+      "pAway": 0.2127,
+      "expGoalsHome": 1.75,
+      "expGoalsAway": 1.05,
       "over25": 0.5322,
-      "btts": 0.5557,
+      "btts": 0.5532,
       "topScore": "1-1",
-      "topScoreP": 0.1268,
+      "topScoreP": 0.1261,
       "drivers": [
-        "Usa is 136 Elo points stronger — the model's lean",
+        "Usa is 141 Elo points stronger — the model's lean",
         "Usa gets the host-nation venue bonus (+75 Elo)",
-        "Expected score 1.7-1.1, over-2.5 goals 53%"
+        "Expected score 1.8-1.1, over-2.5 goals 53%"
       ]
     },
     {
