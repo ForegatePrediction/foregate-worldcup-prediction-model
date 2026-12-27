@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T15:29:36.849Z",
+  "generatedAt": "2026-12-27T15:49:53.777Z",
   "source": "World Football Elo — https://www.eloratings.net",
-  "snapshotDate": "2026-12-26",
+  "snapshotDate": "2026-12-27",
   "dataIsSynthetic": false,
   "method": "Real World Football Elo snapshot used directly (already calibrated on all real internationals).",
   "ratings": {
@@ -17,7 +17,7 @@
     "morocco": 1899,
     "haiti": 1545,
     "scotland": 1715,
-    "usa": 1816,
+    "usa": 1815,
     "paraguay": 1856,
     "australia": 1773,
     "turkey": 1750,
@@ -39,7 +39,7 @@
     "uruguay": 1870,
     "france": 2069,
     "senegal": 1812,
-    "iraq": 1539,
+    "iraq": 1538,
     "norway": 1934,
     "argentina": 2158,
     "algeria": 1688,
